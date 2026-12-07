@@ -21,7 +21,7 @@
         <!-- Alvo de produção: Java 25 LTS (ver docs/PESQUISA_TECNOLOGIAS.md, ADR-01).
              21 é o mínimo suportado pelo projeto; o CI valida em 21 e 25. -->
         <java.version>21</java.version>
-        <jib-maven-plugin.version>3.5.2</jib-maven-plugin.version>
+        <jib-maven-plugin.version>3.5.3</jib-maven-plugin.version>
         <!-- Sobrescrito no CI com -Dimage=... -->
         <image>orange-social:local</image>
 
